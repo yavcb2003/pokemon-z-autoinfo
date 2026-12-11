@@ -2,7 +2,7 @@
 
 Pokédex web para **Pokémon Z**, con los 1018 Pokémon, movimientos, lugares y habilidades del juego. Tiene una pestaña **Combate** que reconoce al Pokémon rival leyendo la pantalla del juego, y te enseña su ficha sola.
 
-**[Abrir la Pokédex](https://sdlt2003.github.io/pokemon-z-autoinfo/)**
+**[Abrir la Pokédex](https://yavcb2003.github.io/pokemon-z-autoinfo/)**
 
 ![Captura de la Pokédex](docs/captura.png)
 
